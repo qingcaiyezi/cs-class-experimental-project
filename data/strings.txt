@@ -1,0 +1,13 @@
+MENU_TITLE|欢迎使用武汉大学校园导游咨询系统 Welcome to WHU tourist guide
+MENU_ITEM_1|景点查询:（请输入1）
+MENU_ITEM_2|线路查询（两点间最短路线）:（请输入2）
+MENU_ITEM_3|游览路线推荐:（请输入3）
+MENU_ITEM_4|显示全部景点:（请输入4）
+MENU_ITEM_5|景点搜索:（请输入5）
+MENU_ITEM_0|退出:（请输入0）
+MENU_PROMPT|请输入选项：
+MSG_NOT_FOUND|没有找到这个景点，请检查输入。
+MSG_BYE|再见。
+MSG_INVALID|没有找到这个指令，请再次输入：
+PARTS_OPTION_TITLE|请选择学部（温馨提示：暂不支持医学部）
+PARTS_OPTION_OPTION_0|返回主菜单
